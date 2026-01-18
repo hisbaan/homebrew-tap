@@ -22,3 +22,7 @@ Currently, this tap contains the following packages:
   ```sh
   brew install kaboom
   ```
+- [envman](https://github.com/hisbaan/envman): A CLI for managing local environment variable files.
+  ```sh
+  brew install envman
+  ```
