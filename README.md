@@ -15,7 +15,10 @@ brew tap hisbaan/tap
 Currently, this tap contains the following packages:
 
 - [didyoumean](https://github.com/hisbaan/didyoumean): A CLI spelling corrector written in Rust.
-
-    ```sh
-    brew install didyoumean
-    ```
+  ```sh
+  brew install didyoumean
+  ```
+- [kaboom](https://github.com/hisbaan/kaboom): A timed TUI tiping game inspired by Bomb Party.
+  ```sh
+  brew install kaboom
+  ```
