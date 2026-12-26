@@ -1,8 +1,8 @@
 cask "notiq@canary" do
-  version "5.2"
-  sha256 "f8d837c57131ed5deaba57acdd0672b763a47e5d78c4bf85364719ccf25e3a79"
+  version "6.1"
+  sha256 "cff4a72c8ab37b23b036c97d50528020c9459a093e69264b939a3e925688d914"
 
-  url "https://github.com/hisbaan/notiq/releases/download/canary/notiq-5.2-8f77a5b-aarch64-darwin.tar.gz"
+  url "https://github.com/hisbaan/notiq/releases/download/canary/notiq-canary-6.1-6f1de7c-aarch64-darwin.tar.gz"
   name "Notiq"
   desc "Desktop companion for Android verification codes"
   homepage "https://github.com/hisbaan/notiq"
