@@ -1,9 +1,9 @@
 class Notiq < Formula
   desc "Desktop companion for Android verification codes"
   homepage "https://github.com/hisbaan/notiq"
-  url "https://github.com/hisbaan/notiq/releases/download/canary/notiq-canary-15.1-c1d45d3-aarch64-darwin.tar.gz"
-  version "0.0.15.1"
-  sha256 "5f58dc1dbcb080a3c47c5ed9baea32842334204529ce71172f2d1eeb6dcb607e"
+  url "https://github.com/hisbaan/notiq/releases/download/canary/notiq-canary-16.1-3a3a24c-aarch64-darwin.tar.gz"
+  version "0.0.16.1"
+  sha256 "af862c35009db1a34c879ecfabaa5e05f301021b65bd2c77a0a5911404d6ada1"
 
   depends_on arch: :arm64
   depends_on :macos
